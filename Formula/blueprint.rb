@@ -1,30 +1,30 @@
 class Blueprint < Formula
   desc "Agent harness CLI with independently versioned assets"
   homepage "https://github.com/krerapus/agent-harness-blueprint"
-  version "1.6.0"
+  version "1.7.0"
   license "MIT"
 
   # Artifacts are produced by agent-harness-blueprint GitHub Releases (source of truth).
   # URLs/sha256 are rewritten by scripts/bump-homebrew-formula.sh after each CLI release.
   on_macos do
     on_arm do
-      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.6.0/blueprint_1.6.0_darwin_arm64.tar.gz"
-      sha256 "275a95fa5afb3459f54a8e607deb9fdf6494e068dbd7c557d13d5ff79a18302b"
+      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.7.0/blueprint_1.7.0_darwin_arm64.tar.gz"
+      sha256 "4c1841aca743a1c364cecca06d9271e0ae2950c16923ae3171cd1aad7f01d1aa"
     end
     on_intel do
-      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.6.0/blueprint_1.6.0_darwin_amd64.tar.gz"
-      sha256 "275a95fa5afb3459f54a8e607deb9fdf6494e068dbd7c557d13d5ff79a18302b"
+      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.7.0/blueprint_1.7.0_darwin_amd64.tar.gz"
+      sha256 "4c1841aca743a1c364cecca06d9271e0ae2950c16923ae3171cd1aad7f01d1aa"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.6.0/blueprint_1.6.0_linux_arm64.tar.gz"
-      sha256 "275a95fa5afb3459f54a8e607deb9fdf6494e068dbd7c557d13d5ff79a18302b"
+      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.7.0/blueprint_1.7.0_linux_arm64.tar.gz"
+      sha256 "4c1841aca743a1c364cecca06d9271e0ae2950c16923ae3171cd1aad7f01d1aa"
     end
     on_intel do
-      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.6.0/blueprint_1.6.0_linux_amd64.tar.gz"
-      sha256 "275a95fa5afb3459f54a8e607deb9fdf6494e068dbd7c557d13d5ff79a18302b"
+      url "https://github.com/krerapus/agent-harness-blueprint/releases/download/v1.7.0/blueprint_1.7.0_linux_amd64.tar.gz"
+      sha256 "4c1841aca743a1c364cecca06d9271e0ae2950c16923ae3171cd1aad7f01d1aa"
     end
   end
 
